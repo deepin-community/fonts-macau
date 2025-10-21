@@ -1,9 +1,9 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: template-repository
-Source: https://github.com/deepin-community/template-repository
+Upstream-Name: fonts-sans
+Source: https://www.deepin.org/
 
-Files: *
-Copyright: 2023 Tsic404 <liuheng@deepin.org>
+Files: debian/*
+Copyright: Deepin Packages Builder <packages@deepin.com>
 License: GPL-2+
  This package is free software; you can redistribute it and/or modify
  it under the terms of the GNU General Public License as published by
@@ -20,3 +20,7 @@ License: GPL-2+
  .
  On Debian systems, the complete text of the GNU General
  Public License version 2 can be found in "/usr/share/common-licenses/GPL-2".
+
+Files: Hei_MSCS.ttf
+Copyright: Copyright 2024, with Reserved Font Name "Hei_MSCS
+License: License: OFL-1.1

@@ -1,5 +1,6 @@
-template-repository (1.0-1) unstable; urgency=medium
+fonts-macau (1.0.0-0deepin1) unstable; urgency=medium
 
-  * Initial release
+  * fonts-amcau init.
+  * add Hei_MSCS.ttf
 
- -- Tsic404 <liuheng@deepin.org>  Sat, 28 Jan 2023 13:46:49 +0800
+ -- lichenggang <lichenggang@deepin.org>  Tue, 21 Oct 2025 13:12:45 +0800
